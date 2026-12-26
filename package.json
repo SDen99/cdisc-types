@@ -1,0 +1,55 @@
+{
+	"name": "cdisc-types",
+	"version": "1.0.0",
+	"description": "TypeScript type definitions for CDISC clinical data standards (Define-XML, SDTM, ADaM, VLM)",
+	"keywords": [
+		"cdisc",
+		"define-xml",
+		"sdtm",
+		"adam",
+		"clinical-trials",
+		"clinical-data",
+		"typescript",
+		"types",
+		"vlm",
+		"value-level-metadata"
+	],
+	"author": "S.Densham",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/SDen99/cdisc-types.git"
+	},
+	"bugs": {
+		"url": "https://github.com/SDen99/cdisc-types/issues"
+	},
+	"homepage": "https://github.com/SDen99/cdisc-types#readme",
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./define-xml": {
+			"types": "./dist/define-xml/index.d.ts",
+			"import": "./dist/define-xml/index.js"
+		},
+		"./vlm": {
+			"types": "./dist/VLMtypes/index.d.ts",
+			"import": "./dist/VLMtypes/index.js"
+		}
+	},
+	"sideEffects": false,
+	"scripts": {
+		"build": "tsc",
+		"prepublishOnly": "npm run build"
+	},
+	"devDependencies": {
+		"typescript": "^5.8.3"
+	},
+	"files": [
+		"dist"
+	]
+}
